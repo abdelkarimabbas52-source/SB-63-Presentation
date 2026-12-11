@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AETHERON | SB-63 Technical Design & Engineering Presentation</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Interactive Mouse-Reactive Canvas Background -->
+  <canvas id="interactiveBg"></canvas>
+
+  <!-- Top HUD -->
+  <header class="hud-top">
+    <div class="brand">
+      <span class="pulse-dot"></span>
+      <strong>AETHERON</strong> <span class="sep">|</span> <span class="sub">SB-63 PROJECT</span>
+    </div>
+    <div class="slide-title-indicator" id="slideTitleIndicator">01 // COVER</div>
+    <div class="controls">
+      <button id="toggleOverview" title="Slide Grid (G)">Grid</button>
+      <button id="toggleLighting" title="Toggle Ambient Lighting (L)">Atmosphere: ON</button>
+      <button id="prevBtn" title="Previous Slide (Left Arrow)">&#9664;</button>
+      <span id="counter">01 / 40</span>
+      <button id="nextBtn" title="Next Slide (Right Arrow)">&#9654;</button>
+    </div>
+  </header>
+
+  <!-- Progress Bar -->
+  <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+
+  <!-- Main Presentation Stage -->
+  <main id="deck" class="deck"></main>
+
+  <!-- Overview Grid Modal -->
+  <div id="overviewModal" class="overview-modal hidden">
+    <div class="overview-header">
+      <h2>AETHERON SB-63 — Presentation Map (40 Slides)</h2>
+      <button id="closeOverview">Close [ESC]</button>
+    </div>
+    <div id="overviewGrid" class="overview-grid"></div>
+  </div>
+
+  <script src="slides-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
